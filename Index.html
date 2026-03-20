@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Idul Fitri - Keluarga Muhammad Amrianto Saputra</title>
+    <meta name="description" content="Ucapan Selamat Idul Fitri 1446 H dari Keluarga Muhammad Amrianto Saputra. Mohon maaf lahir dan batin.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(145deg, #0a2f2a, #0a3b2f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            font-family: 'Poppins', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .card {
+            max-width: 550px;
+            width: 100%;
+            background: rgba(255, 248, 225, 0.96);
+            border-radius: 48px 32px 48px 32px;
+            box-shadow: 0 25px 40px rgba(0,0,0,0.25);
+            overflow: hidden;
+            animation: fadeUp 0.7s ease;
+            position: relative;
+            z-index: 10;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 35px 50px rgba(0,0,0,0.35);
+        }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .header {
+            background: linear-gradient(135deg, #1e4a3b, #0f2c24);
+            padding: 25px 20px 35px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+        .header h1 {
+            font-family: 'Amiri', serif;
+            font-size: 1.8rem;
+            color: #ffefcf;
+        }
+        .arabic-salam {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.4rem;
+            color: #f7d98c;
+            background: rgba(0,0,0,0.25);
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 50px;
+            margin-top: 12px;
+        }
+        .lantern {
+            font-size: 2rem;
+            margin-top: 12px;
+            color: #ffdd99;
+        }
+        .content {
+            padding: 30px 24px 35px;
+            text-align: center;
+        }
+        .fullname {
+            background: #fef3e0;
+            border-radius: 40px;
+            padding: 10px 18px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #2b5e4b;
+        }
+        .quran-verse {
+            background: #f3f0e4;
+            padding: 16px 12px;
+            border-radius: 28px;
+            margin: 15px 0;
+            border-right: 3px solid #c2a15b;
+            border-left: 3px solid #c2a15b;
+        }
+        .arabic-text {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #2c553f;
+            direction: rtl;
+        }
+        .verse-trans {
+            font-size: 0.7rem;
+            color: #7a6a4a;
+            margin-top: 8px;
+        }
+        .message {
+            background: #ffffffd9;
+            padding: 20px 16px;
+            border-radius: 32px;
+            margin: 15px 0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #2c3a2b;
+        }
+        .signature {
+            font-family: 'Amiri', serif;
+            font-weight: bold;
+            margin-top: 12px;
+            color: #966e46;
+        }
+        .doa {
+            background: #e9f0ea;
+            padding: 14px;
+            border-radius: 28px;
+            margin: 15px 0;
+            font-size: 0.85rem;
+        }
+        .doa-arabic {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            font-size: 1rem;
+            direction: rtl;
+            margin-top: 8px;
+        }
+        .footer {
+            font-size: 0.7rem;
+            text-align: center;
+            padding: 15px;
+            background: #fbf5e8;
+            color: #a5825b;
+            border-top: 1px solid #eedbba;
+        }
+        .takbir {
+            background: #f7efdd;
+            border-radius: 30px;
+            padding: 8px;
+            font-size: 0.8rem;
+            color: #8b6946;
+            margin-top: 10px;
+        }
+        .share-btn {
+            background: #25D366;
+            border: none;
+            color: white;
+            font-size: 0.9rem;
+            padding: 10px 20px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 15px;
+            transition: 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .share-btn:hover {
+            background: #128C7E;
+            transform: scale(1.02);
+        }
+        @media (max-width: 480px) {
+            .content { padding: 20px 18px; }
+            .arabic-salam { font-size: 1.1rem; }
+            .arabic-text { font-size: 1rem; }
+            .header h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="card" id="card">
+    <div class="header">
+        <h1>✨ Selamat Idul Fitri ✨</h1>
+        <div class="arabic-salam">السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</div>
+        <div class="lantern"><i class="fas fa-mosque"></i> <i class="fas fa-star-and-crescent"></i></div>
+    </div>
+    <div class="content">
+        <div class="fullname">
+            <i class="fas fa-users"></i> Keluarga Muhammad Amrianto Saputra
+        </div>
+
+        <!-- Petikan Al-Qur'an -->
+        <div class="quran-verse">
+            <div class="arabic-text">
+                شَهْرُ رَمَضَانَ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ هُدًى لِلنَّاسِ
+            </div>
+            <div class="verse-trans">"Bulan Ramadhan, bulan yang diturunkan Al-Qur'an sebagai petunjuk bagi manusia." (QS. Al-Baqarah: 185)</div>
+            <div class="arabic-text" style="margin-top:10px;">
+                وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ
+            </div>
+            <div class="verse-trans">"Dan hendaklah kamu mengagungkan Allah atas petunjuk-Nya." (QS. Al-Baqarah: 185)</div>
+        </div>
+
+        <div class="message">
+            <p>Dengan hati tulus, <strong>Muhammad Amrianto Saputra</strong> sekeluarga mengucapkan:</p>
+            <p style="font-size:1.1rem; font-weight:bold; color:#b4652a;">Selamat Idul Fitri 1446 H</p>
+            <p>🌙 Mohon maaf lahir dan batin 🌙</p>
+            <div class="signature">~ Amrianto & Keluarga ~</div>
+        </div>
+
+        <div class="doa">
+            <i class="fas fa-praying-hands"></i> Doa keluarga:
+            <div class="doa-arabic">
+                رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ
+            </div>
+            <div style="font-size:0.7rem;">"Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan kami sebagai penyenang hati." (QS. Al-Furqan: 74)</div>
+        </div>
+
+        <div class="takbir">
+            <i class="fas fa-allah"></i> الله أكبر الله أكبر لا إله إلا الله، الله أكبر ولله الحمد
+        </div>
+
+        <!-- Tombol Share WhatsApp -->
+        <button class="share-btn" id="shareBtn">
+            <i class="fab fa-whatsapp"></i> Bagikan ke WhatsApp
+        </button>
+    </div>
+    <div class="footer">
+        Minal Aidin wal Faizin | مِنَ الْعَائِدِينَ وَالْفَائِزِينَ
+    </div>
+</div>
+
+<!-- Animasi bintang kecil transparan yang diperbanyak (100+ bintang) -->
+<script>
+    (function createStars() {
+        const starCount = 100; // Jumlah bintang diperbanyak
+        const colors = [
+            'rgba(255, 215, 140, 0.5)',
+            'rgba(255, 200, 120, 0.45)',
+            'rgba(255, 225, 160, 0.55)',
+            'rgba(250, 210, 130, 0.5)',
+            'rgba(255, 220, 150, 0.4)'
+        ];
+        const starSymbols = ['✦', '✧', '⋆', '✶', '✴', '☆', '⭐'];
+        
+        for (let i = 0; i < starCount; i++) {
+            let star = document.createElement('div');
+            let symbol = starSymbols[Math.floor(Math.random() * starSymbols.length)];
+            star.innerHTML = symbol;
+            star.style.position = 'fixed';
+            star.style.fontSize = (Math.random() * 14 + 5) + 'px';
+            star.style.color = colors[Math.floor(Math.random() * colors.length)];
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.pointerEvents = 'none';
+            star.style.zIndex = '1';
+            star.style.opacity = Math.random() * 0.5 + 0.2;
+            star.style.textShadow = '0 0 3px rgba(255,215,0,0.3)';
+            const duration = Math.random() * 12 + 6;
+            const delay = Math.random() * 8;
+            const yMove = Math.random() * 35 + 15;
+            const xMove = (Math.random() - 0.5) * 40;
+            
+            star.style.animation = `floatStar ${duration}s infinite ease-in-out`;
+            star.style.animationDelay = `${delay}s`;
+            star.style.setProperty('--y-move', `${yMove}px`);
+            star.style.setProperty('--x-move', `${xMove}px`);
+            
+            document.body.appendChild(star);
+        }
+        
+        // Bintang berkedip
+        for (let i = 0; i < 50; i++) {
+            let twinkleStar = document.createElement('div');
+            twinkleStar.innerHTML = '✦';
+            twinkleStar.style.position = 'fixed';
+            twinkleStar.style.fontSize = (Math.random() * 8 + 4) + 'px';
+            twinkleStar.style.color = `rgba(255, 220, 140, ${Math.random() * 0.5 + 0.3})`;
+            twinkleStar.style.left = Math.random() * 100 + '%';
+            twinkleStar.style.top = Math.random() * 100 + '%';
+            twinkleStar.style.pointerEvents = 'none';
+            twinkleStar.style.zIndex = '1';
+            twinkleStar.style.animation = `twinkle ${Math.random() * 3 + 2}s infinite`;
+            twinkleStar.style.animationDelay = `${Math.random() * 3}s`;
+            document.body.appendChild(twinkleStar);
+        }
+        
+        // Partikel glitter
+        for (let i = 0; i < 60; i++) {
+            let glitter = document.createElement('div');
+            glitter.innerHTML = '·';
+            glitter.style.position = 'fixed';
+            glitter.style.fontSize = (Math.random() * 6 + 3) + 'px';
+            glitter.style.color = `rgba(255, 235, 170, ${Math.random() * 0.6 + 0.2})`;
+            glitter.style.left = Math.random() * 100 + '%';
+            glitter.style.top = Math.random() * 100 + '%';
+            glitter.style.pointerEvents = 'none';
+            glitter.style.zIndex = '0';
+            glitter.style.animation = `glitterPulse ${Math.random() * 2 + 1.5}s infinite`;
+            document.body.appendChild(glitter);
+        }
+        
+        // Style animasi
+        const styleSheet = document.createElement('style');
+        styleSheet.textContent = `
+            @keyframes floatStar {
+                0% {
+                    transform: translate(0, 0) rotate(0deg);
+                    opacity: 0.2;
+                }
+                25% {
+                    transform: translate(calc(var(--x-move, 8px) * 0.5), calc(var(--y-move, 20px) * 0.3)) rotate(5deg);
+                    opacity: 0.6;
+                }
+                50% {
+                    transform: translate(var(--x-move, 10px), calc(var(--y-move, 25px) * 0.6)) rotate(10deg);
+                    opacity: 0.85;
+                }
+                75% {
+                    transform: translate(calc(var(--x-move, 5px) * 0.3), calc(var(--y-move, 20px) * 0.8)) rotate(5deg);
+                    opacity: 0.5;
+                }
+                100% {
+                    transform: translate(0, 0) rotate(0deg);
+                    opacity: 0.2;
+                }
+            }
+            
+            @keyframes twinkle {
+                0% { opacity: 0.1; transform: scale(0.8); }
+                50% { opacity: 0.9; transform: scale(1.2); text-shadow: 0 0 5px rgba(255,215,0,0.8); }
+                100% { opacity: 0.1; transform: scale(0.8); }
+            }
+            
+            @keyframes glitterPulse {
+                0% { opacity: 0; transform: scale(0.5); }
+                50% { opacity: 0.8; transform: scale(1); }
+                100% { opacity: 0; transform: scale(0.5); }
+            }
+        `;
+        document.head.appendChild(styleSheet);
+        
+        // Canvas background bintang
+        const canvasStars = document.createElement('canvas');
+        canvasStars.style.position = 'fixed';
+        canvasStars.style.top = '0';
+        canvasStars.style.left = '0';
+        canvasStars.style.width = '100%';
+        canvasStars.style.height = '100%';
+        canvasStars.style.pointerEvents = 'none';
+        canvasStars.style.zIndex = '0';
+        canvasStars.style.opacity = '0.35';
+        document.body.insertBefore(canvasStars, document.body.firstChild);
+        
+        const ctx = canvasStars.getContext('2d');
+        let width = window.innerWidth;
+        let height = window.innerHeight;
+        
+        function resizeCanvas() {
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvasStars.width = width;
+            canvasStars.height = height;
+        }
+        
+        function animateCanvas() {
+            if (!ctx) return;
+            ctx.clearRect(0, 0, width, height);
+            for (let i = 0; i < 120; i++) {
+                const x = (i * 131) % width;
+                const y = (i * 253) % height;
+                const alpha = Math.sin(Date.now() * 0.001 + i) * 0.12 + 0.12;
+                ctx.beginPath();
+                ctx.arc(x, y, 1.2, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 215, 140, ${alpha})`;
+                ctx.fill();
+            }
+            requestAnimationFrame(animateCanvas);
+        }
+        
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+        });
+        
+        resizeCanvas();
+        animateCanvas();
+        
+        // Bulan sabit dekorasi
+        let crescent = document.createElement('div');
+        crescent.innerHTML = '☪';
+        crescent.style.position = 'fixed';
+        crescent.style.bottom = '15px';
+        crescent.style.left = '15px';
+        crescent.style.fontSize = '28px';
+        crescent.style.opacity = '0.25';
+        crescent.style.pointerEvents = 'none';
+        crescent.style.zIndex = '1';
+        crescent.style.animation = 'floatCrescent 12s infinite ease-in-out';
+        document.body.appendChild(crescent);
+        
+        const crescentStyle = document.createElement('style');
+        crescentStyle.textContent = `
+            @keyframes floatCrescent {
+                0% { transform: translateY(0px) rotate(0deg); opacity: 0.2; }
+                50% { transform: translateY(-15px) rotate(5deg); opacity: 0.45; }
+                100% { transform: translateY(0px) rotate(0deg); opacity: 0.2; }
+            }
+        `;
+        document.head.appendChild(crescentStyle);
+        
+    })();
+</script>
+
+<!-- Fungsi Share WhatsApp -->
+<script>
+    const shareBtn = document.getElementById('shareBtn');
+    
+    shareBtn.addEventListener('click', function() {
+        // Teks yang akan dibagikan
+        const shareText = `*Selamat Idul Fitri 1446 H* 🌙✨
+
+السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+
+Keluarga *Muhammad Amrianto Saputra* mengucapkan:
+
+"MOHON MAAF LAHIR DAN BATIN"
+
+تَقَبَّلَ اللَّهُ مِنَّا وَمِنكُمْ
+Semoga amal ibadah kita diterima Allah SWT.
+
+🤲 *Doa keluarga:* 
+رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ
+
+Minal Aidin wal Faizin
+الْعَائِدِينَ وَالْفَائِزِينَ
+
+💚 *Bagikan kebahagiaan ini kepada keluarga dan sahabat* 💚`;
+        
+        // Encode teks untuk URL WhatsApp
+        const encodedText = encodeURIComponent(shareText);
+        
+        // Buka WhatsApp Web atau App
+        window.open(`https://wa.me/?text=${encodedText}`, '_blank');
+    });
+</script>
+
+<!-- Tambahan agar tampilan lebih baik di semua device -->
+<script>
+    // Menyesuaikan canvas saat resize
+    window.addEventListener('resize', function() {
+        // Memastikan card tetap di tengah
+        const card = document.querySelector('.card');
+        if (card) {
+            card.style.margin = '0 auto';
+        }
+    });
+    
+    // Efek klik pada tombol share
+    const styleShare = document.createElement('style');
+    styleShare.textContent = `
+        .share-btn:active {
+            transform: scale(0.96);
+        }
+    `;
+    document.head.appendChild(styleShare);
+</script>
+</body>
+</html>
